@@ -1,0 +1,39 @@
+ENVI
+description = {
+  File Resize Result, x resize factor: 1.000000, y resize factor: 1.000000.
+  [Fri Oct 25 12:40:26 2024]}
+samples = 473
+lines   = 497
+bands   = 7
+header offset = 0
+file type = ENVI Standard
+data type = 12
+interleave = bsq
+sensor type = Landsat OLI
+byte order = 0
+x start = 5781
+y start = 2530
+map info = {UTM, 1.000, 1.000, 282585.000, 2120745.000, 3.0000000000e+01, 3.0000000000e+01, 43, North, WGS-84, units=Meters}
+coordinate system string = {PROJCS["WGS_1984_UTM_Zone_43N",GEOGCS["GCS_WGS_1984",DATUM["D_WGS_1984",SPHEROID["WGS_1984",6378137.0,298.257223563]],PRIMEM["Greenwich",0.0],UNIT["Degree",0.0174532925199433]],PROJECTION["Transverse_Mercator"],PARAMETER["False_Easting",500000.0],PARAMETER["False_Northing",0.0],PARAMETER["Central_Meridian",75.0],PARAMETER["Scale_Factor",0.9996],PARAMETER["Latitude_Of_Origin",0.0],UNIT["Meter",1.0]]}
+default bands = {4,3,2}
+wavelength units = Micrometers
+data ignore value = 0
+band names = {
+ ROI Resize (Coastal Aerosol:LC08_L1TP_148047_20180423_20180502_01_T1_MTL.txt), 
+ ROI Resize (Blue:LC08_L1TP_148047_20180423_20180502_01_T1_MTL.txt), 
+ ROI Resize (Green:LC08_L1TP_148047_20180423_20180502_01_T1_MTL.txt), 
+ ROI Resize (Red:LC08_L1TP_148047_20180423_20180502_01_T1_MTL.txt), 
+ ROI Resize (Near Infrared (NIR):LC08_L1TP_148047_20180423_20180502_01_T1_MTL.txt), 
+ ROI Resize (SWIR 1:LC08_L1TP_148047_20180423_20180502_01_T1_MTL.txt), 
+ ROI Resize (SWIR 2:LC08_L1TP_148047_20180423_20180502_01_T1_MTL.txt)}
+wavelength = {
+ 0.443000, 0.482600, 0.561300, 0.654600, 0.864600, 1.609000, 2.201000}
+fwhm = {
+ 0.016000, 0.060100, 0.057400, 0.037500, 0.028200, 0.084700, 0.186700}
+data gain values = {
+ 1.24210000e-02, 1.27190000e-02, 1.17210000e-02, 9.88360000e-03,
+ 6.04830000e-03, 1.50420000e-03, 5.06980000e-04}
+data offset values = {
+ -6.21055500e+01, -6.35968500e+01, -5.86039500e+01, -4.94181500e+01,
+ -3.02414400e+01, -7.52077000e+00, -2.53490000e+00}
+image quality = 9
